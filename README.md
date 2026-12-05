@@ -45,11 +45,11 @@ PyQt5
 ```
 ### Commands:
 ```
-git clone https://github.com/CirqueiraDev/SK-Builder.git
+git clone https://github.com/kanha-24/Wrath.git
 ```
 
 ```
-cd SK-Builder
+cd Wrath
 ```
 
 ```
