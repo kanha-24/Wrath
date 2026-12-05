@@ -18,7 +18,7 @@ class SplashScreen(QWidget):
         self.setStyleSheet(MAIN_STYLE)
 
         # Texto
-        self.text = QLabel("SK Stealer by @CirqueiraDev")
+        self.text = QLabel("Wrath by @ZephyrusDev")
         self.text.setAlignment(Qt.AlignCenter)
         self.text.setFont(QFont("Segoe UI", 16, QFont.Bold))
 
