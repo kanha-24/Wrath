@@ -1,11 +1,10 @@
 <div align="center">
  <h1>
-   Stealer
+  Wrath Stealer
  </h1>
 </div>
 
 
-<br>
 
 <div align="center">
   <h2>
