@@ -1,6 +1,6 @@
 <div align="center">
  <h1>
-   Sirkeira Stealer
+   Stealer
  </h1>
 </div>
 
@@ -64,9 +64,8 @@ python main.py
 
 ---
 
- ### Owner CirqueiraDev:
- - **Discord: Cirqueira**
- - You can contact me on [**Telegram**](https://t.me/cirqueiradev) or [**Instagram**](https://www.instagram.com/sirkeirax/)
- - **Small Community about IT world, leaks and more**: [**RootNet**](https://discord.gg/r7EGGCp6sC)
+ ### Owner ZephyrusDev:
+ - **Discord: Zephyrus**
+ - You can contact me on [**Discord**](https://discord.com/users/1380157225921941537) or [**Instagram**](https://www.instagram.com/illmiusm/)
 
 > **REMEMBER: All information and code provided on this profile are for educational purposes only. The creator is not responsible for any direct or indirect damage resulting from misuse of this material. Whatever you choose to do is entirely at your own risk and responsibility.**
