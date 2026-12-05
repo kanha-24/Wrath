@@ -12,7 +12,7 @@ class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
         self.setWindowIcon(QIcon("./logos/sk_logo.png"))
-        self.setWindowTitle("SK Builder")
+        self.setWindowTitle("Wrath")
         self.setGeometry(100, 50, 1100, 620)
         self.setStyleSheet(MAIN_STYLE)
         
