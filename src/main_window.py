@@ -76,7 +76,7 @@ class MainWindow(QMainWindow):
         icon_label = QLabel("😈")
         icon_label.setStyleSheet("color: #ff4444; font-size: 16px;")
         
-        title = QLabel("SK Builder")
+        title = QLabel("Wrath")
         title.setFont(QFont("Segoe UI", 10, QFont.Bold))
         title.setStyleSheet("color: #e0e0e0;")
         
@@ -137,7 +137,7 @@ class MainWindow(QMainWindow):
         side_layout.addWidget(self.btn_builder)
         side_layout.addStretch()
         
-        footer = QLabel("github.com/CirqueiraDev")
+        footer = QLabel("github.com/kanha-24")
         footer.setStyleSheet("color: #ff4444; font-size: 10px;")
         footer.setAlignment(Qt.AlignCenter)
         side_layout.addWidget(footer)
